@@ -26,6 +26,7 @@ So have some patience and study hard! Dig in now, and keep at it every day.  The
 * Manipulating objects and arrays of data with pure functions
 * Object Oriented Programming
     * Using ```this.``` to connect functions and objects
+* Test Driven Development with Mocha & Assert
 * Fundamental JS syntax & language features
 * js script life cycle
 * Using online code study & visualization tools 
