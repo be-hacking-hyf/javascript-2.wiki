@@ -26,7 +26,8 @@ So have some patience and study hard! Dig in now, and keep at it every day.  The
 * Manipulating objects and arrays of data with pure functions
 * Object Oriented Programming
     * Using ```this.``` to connect functions and objects
-* Early Return design pattern
+* Reading documentation
+* Applying the Early Return design pattern
 * Test Driven Development with Mocha & Assert
 * Fundamental JS syntax & language features
 * js script life cycle
