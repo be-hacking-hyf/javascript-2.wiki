@@ -7,8 +7,8 @@ In class you'll get a first taste of JS, but the main objectives will be underst
 - [Review Time](#review-time)
 - [GitHub Practice](#github-practice)
 - [Reading Documentation](#reading-documentation)
+- [```this``` 101](#this-101)
 - [TDD](#tdd)
-- [Developer Tools](#developer-tools)
 - [Homework Launch](#Homework-launch)
 
 ---
@@ -48,23 +48,24 @@ javascript.info & mdn
 
 ---
 
+## ```this``` 101
+
+how ```this``` works in JS
+
+(start the module exercises)  
+https://be-hacking-hyf.github.io/javascript-2/object-exercises/
+
+
+[TOP](#agenda)
+
+---
+
 ## TDD
 
 
 what's it about?  
 * [What is TDD?](https://github.com/janke-learning/tdd/)
 * split into small groups and look through the "how-to-tdd" exercises starting with [test-suites](https://janke-learning.org/tdd/?exercise=exercises%2Fhow-to-tdd%2Ftest-suites)
-
-[TOP](#agenda)
-
----
-
-
-## Developer Tools
-
-__Why do you need these?__
-* [javascript.info/devtools](https://javascript.info/devtools) -> [bug.html](https://javascript.info/article/devtools/bug.html)
-
 
 [TOP](#agenda)
 
