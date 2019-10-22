@@ -78,7 +78,7 @@ __Some docs to practice reading:__
 how ```this``` works in JS
 
 (start the module exercises)  
-https://be-hacking-hyf.github.io/javascript-2/object-exercises/
+https://github.com/be-hacking-hyf/javascript-2/blob/master/week-1-project/practice-problems/functions-to-objects.js
 
 
 [TOP](#agenda)
@@ -100,10 +100,9 @@ what's it about?
 ## Homework Launch
 
 
-__Objects 101__
-
 __Week 1 Project__
-
+* solve ```isNumberyString``` together (talk about early returning)
+* start ```addSting```
 
 [TOP](#agenda)
 
