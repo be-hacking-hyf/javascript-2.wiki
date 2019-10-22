@@ -2,7 +2,7 @@ This week you'll be learning the first workings of JavaScript as a language in i
 
 
 
-### JS
+### JS (understanding JS in isolated exercises)
 * stepping through scripts with JS Tutor
 * familiarity with basic syntax
 * using the devtools to find errors
@@ -10,7 +10,7 @@ This week you'll be learning the first workings of JavaScript as a language in i
 * tracing function execution
 * a first look at types & operators
 
-### projecting
+### projecting (understanding JS in web pages)
 * understand User Interface vs. Core Logic
 * using the devtools to simulate different devices (responsive design)
 
