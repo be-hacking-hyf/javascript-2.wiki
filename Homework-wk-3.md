@@ -8,8 +8,8 @@
     * the suggested order to study the exercises is how they are required in the index.html
 2. __Suggested Study__:
     * Keep practicing (and moving forward with!) [LearnGitBranching](https://learngitbranching.js.org/) 
-    * Put in a couple hours trying to replicate the branching pattern from [Built with Branches](https://github.com/HackYourFutureBelgium/built-with-branches)
-        * Using GitKraken is fine, there's no need to rush into terminal!
+    * Put in a couple hours trying to replicate the branching pattern from [Built with Branches](https://github.com/HackYourFutureBelgium/built-with-branches) ...
+        * ... in terminal!
     * Begin practicing Command Line (you'll study this in depth later on, but a little prep never hurts!)
         * Complete through ```15 Moving files``` in the interactive [smith-unna command line bootcamp](http://rik.smith-unna.com/command_line_bootcamp/?id=o220tgni8i)
         * Can you build a perfect copy of [this folder structure](https://github.com/HackYourFutureBelgium/replicate-this-from-command-line) on smith-unna?
