@@ -45,11 +45,27 @@ quick references:
 
 ## Reading Documentation
 
+> Welcome to array methods!
 
-array methods
-javascript.info & mdn
+### Reading documentation:
 
-> [a stackoverflow answer](https://stackoverflow.com/questions/10925478/how-to-interpret-api-documentation-function-parameters)
+Documentation is actually a lot like the test cases you have seen so far in your exercises, the main three things to pay attention for are:
+1. __Arguments__: what values do you pass into the function/method?
+1. __Return Value__: what will the function/method return?
+1. __Behavior__: what does the function _do_, how is the return value related to the arguments?
+
+
+__Some docs to practice reading:__
+* [forEach](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach) vs. [map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
+* [slice](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice) vs. [splice](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
+* ([a helpful stackoverflow](https://stackoverflow.com/questions/10925478/how-to-interpret-api-documentation-function-parameters))
+
+### Split into small groups and take a look at these:
+* [about arrays (js.info)](https://javascript.info/array)
+* FCC: [copy an array with ...](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-data-structures/copy-an-array-with-the-spread-operator), [combine arrays with ...](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-data-structures/combine-arrays-with-the-spread-operator)
+* [filter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
+* [mutable vs. immutable](https://github.com/HackYourFutureBelgium/array-methods)
+
 
 
 
