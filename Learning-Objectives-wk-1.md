@@ -6,9 +6,8 @@
 * refactoring between pure functions and object methods
     * not as scary as it sounds, just replace arguments and return values with ```this.```!
     * object methods allow you to define what users can do to your data
-* using immutable array methods to transform user data
+* using immutable array methods 
 * comfort with the TDD format of testing
-* 
 
 ### projecting (understanding JS in web pages)
 * understand User Interface vs. Core Data and Logic
