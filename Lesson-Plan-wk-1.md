@@ -25,10 +25,19 @@ Be ready with your questions from last weeks' homework!
 
 ## GitHub Practice
 
-* Do some [Basic Collaboration](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Collaborating-on-one-Repo-%28basic%29)
-* Clone and study [Built with Branches](https://github.com/HackYourFutureBelgium/built-with-branches)
-* Then try [Collaborating with Branches](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Collaborating-with-Branches-(basic,-GitHub))
+It's time for ... Git in the terminal!
 
+
+Understanding Git
+* continue practicing with [learngitbranching](https://learngitbranching.js.org/)
+* using terminal 
+
+Gitting from Terminal
+* install and get familiar with [git-it](https://github.com/jlord/git-it-electron/)
+
+quick references:
+* [firstaidgit](http://firstaidgit.io/#/)
+* [rogerdudler](http://rogerdudler.github.io/git-guide/)
 
 [TOP](#agenda)
 
