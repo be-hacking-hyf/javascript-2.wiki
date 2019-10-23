@@ -2,23 +2,14 @@
 1. __Wednesday Check-In__: 
     * Don't forget to share your progress in your class wiki!
 1. __Weekly Project__:
-    * Complete and submit your [week 1 project](https://github.com/be-hacking-hyf/javascript-1/tree/master/week-1-project)
-1. __Module Exercises__:
-    * Recommended Progress: Complete up through [truthiness](https://github.com/be-hacking-hyf/javascript-1/blob/master/module-exercises/index.html)  
-    * the suggested order to study the exercises is how they are required in the index.html
+    * Complete and submit your [week 1 project](https://github.com/be-hacking-hyf/javascript-2/tree/master/week-1-project)
 2. __Suggested Study__:
-    * Keep practicing (and moving forward with!) [LearnGitBranching](https://learngitbranching.js.org/) 
-    * Put in a couple hours trying to replicate the branching pattern from [Built with Branches](https://github.com/HackYourFutureBelgium/built-with-branches) ...
-        * ... in terminal!
-    * Begin practicing Command Line (you'll study this in depth later on, but a little prep never hurts!)
-        * Complete through ```15 Moving files``` in the interactive [smith-unna command line bootcamp](http://rik.smith-unna.com/command_line_bootcamp/?id=o220tgni8i)
-        * Can you build a perfect copy of [this folder structure](https://github.com/HackYourFutureBelgium/replicate-this-from-command-line) on smith-unna?
-        * For a little break try playing [Terminus](http://web.mit.edu/mprat/Public/web/Terminus/Web/main.html), it's an online game to practice moving around in the terminal
-    * Begin transitioning from GitKraken to git in the terminal:
-        * [git-it](https://github.com/jlord/git-it-electron/) - a downloadable tutorial on how to use git & github from terminal
-        * [ungit](https://github.com/FredrikNoren/ungit) - a helpful visual user interface for using git from the terminal
-        * [ohmyz.sh](https://ohmyz.sh/) - configures your terminal to be very helpful indeed
-
+    1. Begin studying the DOM by following this [awesome tutorial from Traversy](https://www.youtube.com/playlist?list=PLillGF-RfqbYE6Ik_EuXA2iZFcE082B3s)
+    1. Continue learning git and command line
+        * Keep practicing on [LearnGitBranching](https://learngitbranching.js.org/). the better you can "see" what is happening behind the scenes the more comfortable you will be using git from terminal
+        * Build your confidence with the command line (without git).  Some resources: [HYF Ams](https://github.com/HackYourFuture/CommandLine), [a nice video tutorial](https://www.youtube.com/watch?v=A-BjEw-Wxlg)
+        * For more study resource check out [git-github-practice](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Helpful-Resources)
+        * Challenge:  can you replicate [Built with Branches](https://github.com/HackYourFutureBelgium/built-with-branches) ... in terminal!
 
 
 
@@ -35,7 +26,7 @@ When you've finished the project and your bio, let us know on your class' homewo
 ## Homework Policy 
 
 1. Missing  _3_  homework submissions is grounds for leaving Hack Your Future.  Should this happen we will have a 1-1 meeting with you to determine the best course of action.   (not turning on GitHub Pages counts as a missed submission!)
-1. Submitting  _2_  incomplete homework assignments is a sign that you need more support or accommodation from us.  Should this happen we will schedule a 1-1 meeting with you to understand your situation and how we can best help you.  
+1. Submitting  _2_  incomplete homework assignments is a sign that you need more support or accommodation from us.  Should this happen please get in touch with us to schedule a 1-1 meeting with so we can understand your situation and how we can best help you.  
 1. Cheating  _1_  time is grounds for leaving Hack Your Future. if we find out you are doing this we will have a 1-1 meeting and it will probably be the end of your time with us.
 
 What does this all mean?  It means:  
