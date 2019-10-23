@@ -5,6 +5,7 @@ In class you'll get a first taste of JS, but the main objectives will be underst
 
 ### Agenda:
 - [Review Time](#review-time)
+- [Problem Solving Practice](#problem-solving-practice)
 - [GitHub Practice](#github-practice)
 - [Reading Documentation](#reading-documentation)
 - [```this``` 101](#this-101)
@@ -18,6 +19,14 @@ In class you'll get a first taste of JS, but the main objectives will be underst
 Be ready with your questions from last weeks' homework!
 
 (your new coaches won't know specifically what you worked on, but can certainly answer your questions if you give them some context)
+
+[TOP](#agenda)
+
+---
+
+## Problem Solving Practice
+
+http://dondi.lmu.build/share/intro/pseudocode2js-v02.pdf
 
 [TOP](#agenda)
 
