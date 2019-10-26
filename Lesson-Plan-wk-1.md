@@ -26,6 +26,10 @@ Be ready with your questions from last weeks' homework!
 
 ## Problem Solving Practice
 
+Breaking down a problem and solve it using pseudo code.
+
+References:
+
 * <http://dondi.lmu.build/share/intro/pseudocode2js-v02.pdf>
 * <https://computersciencementor.com/pseudocode/>
 * <https://www.unf.edu/~broggio/cop2221/2221pseu.htm>
@@ -58,7 +62,7 @@ Understanding Git
 Gitting from Terminal
 * install and get familiar with [git-it](https://github.com/jlord/git-it-electron/)
 
-quick references:
+References:
 * [firstaidgit](http://firstaidgit.io/#/)
 * [rogerdudler](http://rogerdudler.github.io/git-guide/)
 
