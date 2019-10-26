@@ -26,13 +26,21 @@ Be ready with your questions from last weeks' homework!
 
 ## Problem Solving Practice
 
-http://dondi.lmu.build/share/intro/pseudocode2js-v02.pdf  
-https://www.khanacademy.org/computing/computer-programming/programming/good-practices/pt/planning-with-pseudo-code  
-https://computersciencementor.com/pseudocode/  
-https://www.youtube.com/watch?v=G6iYdYO69CE  
-https://www.vikingcodeschool.com/software-engineering-basics/practice-with-pseudo-coding  
-https://www.unf.edu/~broggio/cop2221/2221pseu.htm  
+* <http://dondi.lmu.build/share/intro/pseudocode2js-v02.pdf>
+* <https://computersciencementor.com/pseudocode/>
+* <https://www.unf.edu/~broggio/cop2221/2221pseu.htm>
 
+> Explains differences between pseudo code and code. 
+> Possible syntaxes to write pseudo code.
+
+* <https://www.khanacademy.org/computing/computer-programming/programming/good-practices/pt/planning-with-pseudo-code>
+* <https://www.vikingcodeschool.com/software-engineering-basics/practice-with-pseudo-coding>
+
+> Practical examples of how writing pseudo code can help break down a problem.
+
+* <https://www.youtube.com/watch?v=G6iYdYO69CE>
+
+> Transforming pseudo code to real javascript
 
 [TOP](#agenda)
 
