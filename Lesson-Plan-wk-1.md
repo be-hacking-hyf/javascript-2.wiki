@@ -20,6 +20,8 @@ Be ready with your questions from last weeks' homework!
 
 (your new coaches won't know specifically what you worked on, but can certainly answer your questions if you give them some context)
 
+> practice reviewing your solutions with the sources in debugger
+
 [TOP](#agenda)
 
 ---
