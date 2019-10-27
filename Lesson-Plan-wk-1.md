@@ -100,7 +100,8 @@ __Some docs to practice reading:__
 * [filter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
 * [mutable vs. immutable](https://github.com/HackYourFutureBelgium/array-methods)
 
-
+### Look at the week's Project Tables
+* [week 1 project tables](https://github.com/be-hacking-hyf/javascript-2/tree/master/week-1-project)
 
 
 [TOP](#agenda)
