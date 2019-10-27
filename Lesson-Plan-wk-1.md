@@ -28,25 +28,30 @@ Be ready with your questions from last weeks' homework!
 
 ## Problem Solving Practice
 
-Breaking down a problem and solve it using pseudo code.
 
-References:
+### Pseudo Code
 
-* <http://dondi.lmu.build/share/intro/pseudocode2js-v02.pdf>
-* <https://computersciencementor.com/pseudocode/>
-* <https://www.unf.edu/~broggio/cop2221/2221pseu.htm>
+There is no correct way to write pseudo-code, below are some resources for you to start finding what makes sense to you:
+* [from pseudo to JS](http://dondi.lmu.build/share/intro/pseudocode2js-v02.pdf)
+* [a nice guide](https://computersciencementor.com/pseudocode/)
+* [khan academy](https://www.khanacademy.org/computing/computer-programming/programming/good-practices/pt/planning-with-pseudo-code)
+* [viking code school](https://www.vikingcodeschool.com/software-engineering-basics/practice-with-pseudo-coding)
+* [a nice loop video](https://www.youtube.com/watch?v=G6iYdYO69CE)
 
-> Explains differences between pseudo code and code. 
-> Possible syntaxes to write pseudo code.
+### Flow-Charts
 
-* <https://www.khanacademy.org/computing/computer-programming/programming/good-practices/pt/planning-with-pseudo-code>
-* <https://www.vikingcodeschool.com/software-engineering-basics/practice-with-pseudo-coding>
+Flow-charts can be a very nice way to visualize what is happening inside your code:
+* [a nice video](https://www.youtube.com/watch?v=AlEBMhxreo0)
+* [a short article](https://pseudocodeexamples.com/how-to-convert-flowchart-to-pseudocode/)
+* [a detailed guide](https://www.brainkart.com/article/Algorithm--Pseudocode-and-Flowchart_6945/)
+* two sites for visualizing your code as flow-charts, neither is perfect but they are both helpful
+    * [code2flow](https://code2flow.com/app)
+    * [flowviz](https://janke-learning.org/flowviz/)
 
-> Practical examples of how writing pseudo code can help break down a problem.
 
-* <https://www.youtube.com/watch?v=G6iYdYO69CE>
+### Parsons Practice
 
-> Transforming pseudo code to real javascript
+Break into small groups and study some of the exercises on [the parsonizer](https://janke-learning.org/parsonizer/).  Parsons problems are a great way to practice the logic of coding without getting stuck on errors.
 
 [TOP](#agenda)
 
