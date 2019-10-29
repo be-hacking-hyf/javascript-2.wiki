@@ -102,6 +102,7 @@ Below are some recommended resources for learning JavaScript.  Take a look at ea
 * arrays: [pop/push, shift/unshift](https://javascript.info/array#methods-pop-push-shift-unshift)
 * arrays: [native methods](https://javascript.info/array-methods)
 * arrays: [mutating vs. non-mutating methods](https://github.com/HackYourFutureBelgium/array-methods)
+* [Array Cardio with Wes Bos](https://duckduckgo.com/?q=wesbos+array+cardio&t=ffab&atb=v189-6&iax=videos&ia=videos)  
 * objects: [getting started](https://javascript.info/object)
 * objects: [literals & properties](https://javascript.info/object#literals-and-properties)
 * objects: [dots vs. brackets](https://github.com/janke-learning/dots-vs-brackets)
