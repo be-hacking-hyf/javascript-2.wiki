@@ -4,7 +4,9 @@
 1. __Weekly Project__:
     * Complete and submit your [week 1 project](https://github.com/be-hacking-hyf/javascript-2/tree/master/week-1-project)
 2. __Suggested Study__:
-    1. Begin studying the DOM by following this [awesome tutorial from Traversy](https://www.youtube.com/playlist?list=PLillGF-RfqbYE6Ik_EuXA2iZFcE082B3s)
+    1. Build some fun side-projects and begin studying the DOM:
+        * [JavaScript30, awesome guided projects](https://javascript30.com/). recommended: Array Cardios, Dev Tool Tricks, Objects & Arrays
+        * [a DOM tutorial from Traversy](https://www.youtube.com/playlist?list=PLillGF-RfqbYE6Ik_EuXA2iZFcE082B3s)
     1. Continue learning git and command line
         * Keep practicing on [LearnGitBranching](https://learngitbranching.js.org/). the better you can "see" what is happening behind the scenes the more comfortable you will be using git from terminal
         * Build your confidence with the command line (without git).  Some resources: [HYF Ams](https://github.com/HackYourFuture/CommandLine), [a nice video tutorial](https://www.youtube.com/watch?v=A-BjEw-Wxlg)
