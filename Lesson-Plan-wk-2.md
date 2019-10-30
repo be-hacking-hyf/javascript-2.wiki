@@ -1,63 +1,77 @@
 
 
+In class you'll get a first taste of JS, but the main objectives will be understanding why JavaScript is important and learning how to start the homeworks.
+
 
 ### Agenda:
 - [Review Time](#review-time)
-- [GitHub Practice](#github-practice)
-- [Peer Review](#peer-review)
+- [Git Practice](#git-practice)
+- [Reading Documentation](#reading-documentation)
 - [Homework Launch](#Homework-launch)
 
 ---
 
 ## Review Time
 
-Be ready with your questions from last weeks' homework and project!
+Be ready with your questions from last weeks' homework!
+
+(your new coaches won't know specifically what you worked on, but can certainly answer your questions if you give them some context)
+
+> practice reviewing your solutions with the sources in debugger
 
 [TOP](#agenda)
 
 ---
 
-## GitHub Practice
+## Git Practice
 
-* Do some [Basic Collaboration](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Collaborating-on-one-Repo-%28basic%29)
-* Study [Built with Branches](https://github.com/HackYourFutureBelgium/built-with-branches)
-* Then try a little [Collaborating with Branches](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Collaborating-with-Branches-(basic,-GitHub))
+[learngitbranching](https://learngitbranching.js.org/)
+
+[TOP](#agenda)
+
+---
+
+## Reading Documentation
+
+> Welcome to array methods!
+
+### Reading documentation:
+
+Documentation is actually a lot like the test cases you have seen so far in your exercises, the main three things to pay attention for are:
+1. __Arguments__: what values do you pass into the function/method?
+1. __Return Value__: what will the function/method return?
+1. __Behavior__: what does the function _do_, how is the return value related to the arguments?
+
+
+__Some docs to practice reading:__
+* [forEach](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach) vs. [map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
+* [slice](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice) vs. [splice](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
+* ([a helpful stackoverflow](https://stackoverflow.com/questions/10925478/how-to-interpret-api-documentation-function-parameters))
+
+### Split into small groups and take a look at these:
+* [about arrays (js.info)](https://javascript.info/array)
+* FCC: [copy an array with ...](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-data-structures/copy-an-array-with-the-spread-operator), [combine arrays with ...](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-data-structures/combine-arrays-with-the-spread-operator)
+* [filter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
+* [mutable vs. immutable](https://github.com/HackYourFutureBelgium/array-methods)
+
+### Look at the week's Project Tables
+* [week 1 project tables](https://github.com/be-hacking-hyf/javascript-2/tree/master/week-1-project)
 
 
 [TOP](#agenda)
 
 ---
 
-## Peer Review
-
-Split into small groups and do some reviewing/studying of last week's homework:
-* What was most challenging?
-* What was most rewarding?
-* What were you not able to finish?
-* What will you focus on next week?
-
-Also take turns explaining what you understand about JavaScript to each other.  You can use your exercises as a guide, or the [JavaScript Fundamentals](https://javascript.info/first-steps) page from javascript.info.
-
-Be sure to ask your coaches for help if you need it!
-
-[TOP](#agenda)
-
----
 
 ## Homework Launch
 
 
-__Module Exercises__
-1. Complete the rest of the ```Functions``` exercises together to get the hang of test cases.
-
-
-__Week 2 Project__
-1. Review [three layer handlers](https://github.com/janke-learning/three-layer-handers)
-1. Read through the [development table](https://github.com/be-hacking-hyf/javascript-1/blob/master/week-2-project) for the week 2 project as a class to help understand how incremental development can be applied to the weekly project
-1. Make it as far as you can on the ```constantize``` user story in small groups
-
+__Week 1 Project__
+* solve ```isPrimitive``` together
+* solve ```hasKey```: talk about why ```Object.hasOwnProperty``` is important
 
 [TOP](#agenda)
+
 
 
 
