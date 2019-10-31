@@ -32,6 +32,8 @@ Below are some recommended resources for learning JavaScript.  Take a look at ea
 * [__Philip Guo video series__](https://www.youtube.com/watch?v=VZfNZGekVms&list=PLzV58Zm8FuBJFfQN5il3ujx6FDAY8Ds3u) and [article introducing them](http://www.pgbovine.net/javascript-language-fundamentals.htm) - _highly_ recommended, based on JS Tutor 
 * [MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics) - where you go to dig deeper
 * [FreeCodeCamp](https://www.freecodecamp.org), [JavaScript in 3 Hours](https://www.youtube.com/watch?v=PkZNo7MFNFg) & [video series](https://medium.freecodecamp.org/my-giant-javascript-basics-course-is-now-live-on-youtube-and-its-100-free-9020a21bbc27) - for lots of structured practice
+* [Practical JavaScript](https://watchandcode.com/p/practical-javascript) - one of the best tutorials ... eeevvveeerrr
+* [JavaScript 30](https://javascript30.com/) - awesome projects and tutorial videos
 
 ### writing stylish code:
 * [air bnb style guide](https://github.com/airbnb/javascript)
