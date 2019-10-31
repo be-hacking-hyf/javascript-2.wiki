@@ -6,6 +6,7 @@
 2. __Suggested Study__:
     1. Build some fun side-projects and begin studying the DOM:
         * [JavaScript30, awesome guided projects](https://javascript30.com/). recommended: Array Cardios, Dev Tool Tricks, Objects & Arrays
+        * [Practical JavaScript](https://watchandcode.com/p/practical-javascript) - one of the best tutorials ... eeevvveeerrr
         * [a DOM tutorial from Traversy](https://www.youtube.com/playlist?list=PLillGF-RfqbYE6Ik_EuXA2iZFcE082B3s)
     1. Continue learning git and command line
         * Keep practicing on [LearnGitBranching](https://learngitbranching.js.org/). the better you can "see" what is happening behind the scenes the more comfortable you will be using git from terminal
