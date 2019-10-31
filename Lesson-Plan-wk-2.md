@@ -65,6 +65,7 @@ __Some docs to practice reading:__
 
 ## Homework Launch
 
+> Linters and style guides: Does everyone have one installed?
 
 __Week 1 Project__
 * solve ```isPrimitive``` together
