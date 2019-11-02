@@ -23,9 +23,12 @@ Be ready with your questions from last weeks' homework!
 
 ---
 
-## Git Practice
+## Git(hub) Practice
 
-[learngitbranching](https://learngitbranching.js.org/)
+- [updating a fork](https://www.sitepoint.com/quick-tip-sync-your-fork-with-the-original-without-the-cli/)
+- [resolving a merge conflict](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/resolving-a-merge-conflict-on-github)
+- understanding how remotes work <https://learngitbranching.js.org/>
+  - complete the remote exercises
 
 [TOP](#agenda)
 
