@@ -48,9 +48,11 @@ Documentation is actually a lot like the test cases you have seen so far in your
 * [about objects (js.info)](https://javascript.info/object)
 * [copying an object](https://scotch.io/bar-talk/copying-objects-in-javascript0
 
+### Exercise
+* solve ```objects.js```
+
 ### Look at the week's Project Tables
 * [week 2 project tables](https://github.com/be-hacking-hyf/javascript-2/tree/master/week-2-project)
-
 
 [TOP](#agenda)
 
@@ -61,7 +63,7 @@ Documentation is actually a lot like the test cases you have seen so far in your
 
 > Linters and style guides: Does everyone have one installed?
 
-__Week 1 Project__
+__Week 2 Project__
 * solve ```isPrimitive``` together
 * solve ```hasKey```: talk about why ```Object.hasOwnProperty``` is important
 
