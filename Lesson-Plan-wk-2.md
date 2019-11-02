@@ -49,7 +49,7 @@ Documentation is actually a lot like the test cases you have seen so far in your
 * [copying an object](https://scotch.io/bar-talk/copying-objects-in-javascript0
 
 ### Look at the week's Project Tables
-* [week 1 project tables](https://github.com/be-hacking-hyf/javascript-2/tree/master/week-1-project)
+* [week 2 project tables](https://github.com/be-hacking-hyf/javascript-2/tree/master/week-2-project)
 
 
 [TOP](#agenda)
