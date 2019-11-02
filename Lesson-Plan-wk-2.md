@@ -6,6 +6,7 @@ In class you'll get a first taste of JS, but the main objectives will be underst
 ### Agenda:
 - [Review Time](#review-time)
 - [Git Practice](#git-practice)
+- [User interface (recap)](#user-interface)
 - [Reading Documentation](#reading-documentation)
 - [Homework Launch](#Homework-launch)
 
@@ -27,6 +28,15 @@ In class you'll get a first taste of JS, but the main objectives will be underst
 - [resolving a merge conflict](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/resolving-a-merge-conflict-on-github)
 - understanding how remotes work <https://learngitbranching.js.org/>
   - complete the remote exercises
+
+[TOP](#agenda)
+
+---
+
+## User interface
+
+- selecting elements
+- attaching listeners
 
 [TOP](#agenda)
 
